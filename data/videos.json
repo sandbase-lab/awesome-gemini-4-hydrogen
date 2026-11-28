@@ -2014,7 +2014,7 @@
   "durationMs": 42422,
   "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2121877676042682538/video.mp4",
   "promptShared": false,
-  "featured": 4,
+  "featured": 3,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2121877676042682538/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2121877676042682538"
  },
@@ -3353,24 +3353,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2123843882937155607"
  },
  {
-  "id": "2124034158423089211",
-  "title": "A cute smiling ghost in Three.js",
-  "title_zh": "Three.js呈现手持热杯的可爱幽灵",
-  "category": "3d-scene",
-  "author": {
-   "handle": "srikanthvaluri",
-   "name": "Sree"
-  },
-  "postUrl": "https://x.com/srikanthvaluri/status/2124034158423089211",
-  "createdAt": "2026-11-21T06:56:20.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2124034158423089211/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2124034158423089211/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2124034158423089211"
- },
- {
   "id": "2124421508563149279",
   "title": "A 3D Lamborghini Veneno in Three.js",
   "title_zh": "使用 Three.js 构建的 3D 兰博基尼毒药",
@@ -3421,7 +3403,7 @@
   "durationMs": null,
   "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2124730278992367846/video.mp4",
   "promptShared": false,
-  "featured": 3,
+  "featured": 4,
   "poster": "https://www.sandbase.ai/lab/media/x/glm-5-4/2124745913457627404/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2124730278992367846"
  },
@@ -3974,6 +3956,24 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2126348879616700859"
  },
  {
+  "id": "2126385471421026546",
+  "title": "Comparison of 3D baroque clock tower generations",
+  "title_zh": "多款模型生成3D巴洛克钟楼对比",
+  "category": "comparison",
+  "author": {
+   "handle": "srikanthvaluri",
+   "name": "Sree"
+  },
+  "postUrl": "https://x.com/srikanthvaluri/status/2126385471421026546",
+  "createdAt": "2026-11-27T18:39:37.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126385471421026546/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126385471421026546/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2126385471421026546"
+ },
+ {
   "id": "2126391358642606302",
   "title": "Motion video recreated from reference assets",
   "title_zh": "基于参考视频生成的动态视觉短片",
@@ -3990,5 +3990,59 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2126391358642606302/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2126391358642606302"
+ },
+ {
+  "id": "2126508593528861060",
+  "title": "Instrumental music video titled The Drifting Tranquility",
+  "title_zh": "器乐音乐视频《漂浮的宁静》",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "DavidLi36143625",
+   "name": "David Liang"
+  },
+  "postUrl": "https://x.com/DavidLi36143625/status/2126508593528861060",
+  "createdAt": "2026-11-28T02:48:51.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2126508593528861060/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2126508593528861060/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2126508593528861060"
+ },
+ {
+  "id": "2126656854864396446",
+  "title": "Fight prompt comparison between two AI models",
+  "title_zh": "两款AI模型的战斗提示词效果对比",
+  "category": "comparison",
+  "author": {
+   "handle": "OmedVibeCodes",
+   "name": "OmedTheVibeCoder"
+  },
+  "postUrl": "https://x.com/OmedVibeCodes/status/2126656854864396446",
+  "createdAt": "2026-11-28T12:38:00.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2126656854864396446/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2126656854864396446/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2126656854864396446"
+ },
+ {
+  "id": "2126737836208693490",
+  "title": "Comparing AI city builds in Cities: Skylines",
+  "title_zh": "对比多款AI在《城市天际线》中的设计表现",
+  "category": "comparison",
+  "author": {
+   "handle": "radshaan",
+   "name": "Ishan"
+  },
+  "postUrl": "https://x.com/radshaan/status/2126737836208693490",
+  "createdAt": "2026-11-28T17:59:47.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2126737836208693490/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2126737836208693490/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2126737836208693490"
  }
 ]
