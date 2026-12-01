@@ -2,7 +2,7 @@
 
 [English](../prompts.md) · 简体中文 · [← 返回合集](../../README.zh-CN.md)
 
-共 50 条 Gemini 4 Hydrogen 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 Gemini 4 Hydrogen 一键 **复刻**。第一次写 Gemini 4 Hydrogen 提示词？先看 [提示词写法](prompt-guide.md)。
+共 52 条 Gemini 4 Hydrogen 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 Gemini 4 Hydrogen 一键 **复刻**。第一次写 Gemini 4 Hydrogen 提示词？先看 [提示词写法](prompt-guide.md)。
 
 每条都按 X 上发布的原文引用作者帖子。有的作者描述的是任务而不是完整提示词，有的把全文放在回复里，请打开 X 原帖查看讨论串。帖子原文保留作者语言。
 
@@ -10,7 +10,7 @@
 - [动效](#motion-graphics) (6)
 - [产品界面](#ui-demo) (1)
 - [讲解](#explainer) (1)
-- [测试对比](#comparison) (30)
+- [测试对比](#comparison) (32)
 
 <a id="3d-scene"></a>
 
@@ -965,4 +965,35 @@ Watch the 15s side by side video below to see exactly when they break. 👇
 Which model's approach do you prefer?
  
 #Gemini #AIVideo #GenerativeAI #TechBenchmark #AI
+```
+
+### 大模型纯HTML奔跑雄狮动画生成对比
+
+[@Kresnik_00](https://x.com/Kresnik_00/status/2127393268900188331) · [观看](https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2127393268900188331/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2127393268900188331?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-hydrogen&utm_content=prompt-index)
+
+```text
+심심해서 해 보았습니다. 작업리더는 opus5.5였어요
+
+진행 방식
+- 모델마다 "노을 지는 사바나에서 갈기 있는 수사자가 왼쪽에서 오른쪽으로 달리는 800x800 HTML 애니메이션"을 한 번에 짜게 했어요. 외부 이미지와 라이브러리는 금지했고, 렌더링해 보고 고치는 것도 금지했어요
+- 결과물은 손대지 않았어요. 각 HTML을 30fps로 프레임마다 찍어서 이름표만 붙였어요
+
+모델 별 특징
+- Fable: 사자를 가장 크게 그렸고 화면 가운데에서 계속 달려요. 다리 움직임도 가장 자연스러워 보여요
+- Opus, Sol, Grok: 사자가 화면을 가로질러 지나가는 방식이라 사자가 안 보이는 순간이 있어요. Sol은 사자가 작고 화면 끝에 있는 시간이 길어요
+- Astra: 사자가 작고 단순하지만 달리는 동작은 깔끔해요
+- Gemini Hydrogen: 다리가 관절 인형처럼 꺾여서 로봇 사자 같아요
+```
+
+### Three.js 3D弹球游戏生成效果对比
+
+[@selcamx](https://x.com/selcamx/status/2127562400023146821) · [观看](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2127562400023146821/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2127562400023146821?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-hydrogen&utm_content=prompt-index)
+
+```text
+gemini 4 carbon doubles in price tomorrow (dec 1), so i gave carbon and hydrogen the exact same 1-shot three.js prompt: working 3d pinball with auto-flippers
+
+gemini 4 carbon: 10m 55s ($1.41)
+gemini 4 hydrogen: 1m 59s ($0.25)
+
+carbon built a full multiball cabinet and hit a 5x combo by frame 75
 ```

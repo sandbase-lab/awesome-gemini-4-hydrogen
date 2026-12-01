@@ -2,7 +2,7 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-50 Gemini 4 Hydrogen videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with Gemini 4 Hydrogen on SandBase Lab. New to prompting Gemini 4 Hydrogen? Start with the [prompt guide](prompt-guide.md).
+52 Gemini 4 Hydrogen videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with Gemini 4 Hydrogen on SandBase Lab. New to prompting Gemini 4 Hydrogen? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X, where the prompt is shared. Some creators describe the task rather than pasting the whole prompt, and some put the full text in a reply: open the post on X to read the thread. Posts keep the creator's language.
 
@@ -10,7 +10,7 @@ Each entry quotes the creator's post as published on X, where the prompt is shar
 - [Motion graphics](#motion-graphics) (6)
 - [Product UI](#ui-demo) (1)
 - [Explainers](#explainer) (1)
-- [Tests & comparisons](#comparison) (30)
+- [Tests & comparisons](#comparison) (32)
 
 <a id="3d-scene"></a>
 
@@ -965,4 +965,35 @@ Watch the 15s side by side video below to see exactly when they break. 👇
 Which model's approach do you prefer?
  
 #Gemini #AIVideo #GenerativeAI #TechBenchmark #AI
+```
+
+### Running lion HTML animation comparison across models
+
+[@Kresnik_00](https://x.com/Kresnik_00/status/2127393268900188331) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2127393268900188331/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2127393268900188331?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-hydrogen&utm_content=prompt-index)
+
+```text
+심심해서 해 보았습니다. 작업리더는 opus5.5였어요
+
+진행 방식
+- 모델마다 "노을 지는 사바나에서 갈기 있는 수사자가 왼쪽에서 오른쪽으로 달리는 800x800 HTML 애니메이션"을 한 번에 짜게 했어요. 외부 이미지와 라이브러리는 금지했고, 렌더링해 보고 고치는 것도 금지했어요
+- 결과물은 손대지 않았어요. 각 HTML을 30fps로 프레임마다 찍어서 이름표만 붙였어요
+
+모델 별 특징
+- Fable: 사자를 가장 크게 그렸고 화면 가운데에서 계속 달려요. 다리 움직임도 가장 자연스러워 보여요
+- Opus, Sol, Grok: 사자가 화면을 가로질러 지나가는 방식이라 사자가 안 보이는 순간이 있어요. Sol은 사자가 작고 화면 끝에 있는 시간이 길어요
+- Astra: 사자가 작고 단순하지만 달리는 동작은 깔끔해요
+- Gemini Hydrogen: 다리가 관절 인형처럼 꺾여서 로봇 사자 같아요
+```
+
+### Comparison of 3D pinball games in Three.js
+
+[@selcamx](https://x.com/selcamx/status/2127562400023146821) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2127562400023146821/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2127562400023146821?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-hydrogen&utm_content=prompt-index)
+
+```text
+gemini 4 carbon doubles in price tomorrow (dec 1), so i gave carbon and hydrogen the exact same 1-shot three.js prompt: working 3d pinball with auto-flippers
+
+gemini 4 carbon: 10m 55s ($1.41)
+gemini 4 hydrogen: 1m 59s ($0.25)
+
+carbon built a full multiball cabinet and hit a 5x combo by frame 75
 ```
