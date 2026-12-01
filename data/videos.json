@@ -2014,7 +2014,7 @@
   "durationMs": 42422,
   "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2121877676042682538/video.mp4",
   "promptShared": false,
-  "featured": 3,
+  "featured": 4,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2121877676042682538/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2121877676042682538"
  },
@@ -3403,7 +3403,7 @@
   "durationMs": null,
   "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2124730278992367846/video.mp4",
   "promptShared": false,
-  "featured": 4,
+  "featured": 3,
   "poster": "https://www.sandbase.ai/lab/media/x/glm-5-4/2124745913457627404/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2124730278992367846"
  },
