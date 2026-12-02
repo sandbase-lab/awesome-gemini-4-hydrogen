@@ -2,12 +2,12 @@
 
 [English](../prompts.md) · 简体中文 · [← 返回合集](../../README.zh-CN.md)
 
-共 52 条 Gemini 4 Hydrogen 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 Gemini 4 Hydrogen 一键 **复刻**。第一次写 Gemini 4 Hydrogen 提示词？先看 [提示词写法](prompt-guide.md)。
+共 53 条 Gemini 4 Hydrogen 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 Gemini 4 Hydrogen 一键 **复刻**。第一次写 Gemini 4 Hydrogen 提示词？先看 [提示词写法](prompt-guide.md)。
 
 每条都按 X 上发布的原文引用作者帖子。有的作者描述的是任务而不是完整提示词，有的把全文放在回复里，请打开 X 原帖查看讨论串。帖子原文保留作者语言。
 
 - [3D 场景](#3d-scene) (12)
-- [动效](#motion-graphics) (6)
+- [动效](#motion-graphics) (7)
 - [产品界面](#ui-demo) (1)
 - [讲解](#explainer) (1)
 - [测试对比](#comparison) (32)
@@ -305,22 +305,41 @@ Each model does one part of the pipeline.
 See the full prompt set used in the reply section below.
 ```
 
-### Little Ember Wings AI音乐视频
+### 瓷器与黄金极乐世界音乐视频
 
-[@DavidLi36143625](https://x.com/DavidLi36143625/status/2125918679196107086) · [观看](https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2125918679196107086/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2125918679196107086?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-hydrogen&utm_content=prompt-index)
+[@DavidLi36143625](https://x.com/DavidLi36143625/status/2127262417864605789) · [观看](https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2127262417864605789/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2127262417864605789?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-hydrogen&utm_content=prompt-index)
 
 ```text
 Today's Sharing
 
-Little Ember Wings
+Elysium of Porcelain and Gold
 
-New Music Video made with @Grok @Imagine
+New Instrumental Music Video made with @Grok @Imagine
 
-Story/Prompt Design: Gemini 4 Hydrogen
-Image/Video: Grok Imagine (Agent Mode)
+Scene/Prompt Design: Gemini 4 Hydrogen
+Image/Video: Grok Imagine
 Music: Suno
 
 See the full prompt set used in the reply section below.
+
+Note: This video project was inspired by the quoted post. Thanks to @RockGrokAI for sharing the prompt.
+```
+
+### 菜市场打斗写实动作视频
+
+[@DavidLi36143625](https://x.com/DavidLi36143625/status/2127951395286593653) · [观看](https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2127951395286593653/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2127951395286593653?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-hydrogen&utm_content=prompt-index)
+
+```text
+Today's Sharing
+
+Fight at the Wet Market
+
+New Realistic Fighting Video made with @Grok @Imagine
+
+Image/Video: Grok Imagine
+Scene/Prompt Design: Gemini 4 Hydrogen
+
+See the prompt set used in the reply section below.
 ```
 
 <a id="ui-demo"></a>

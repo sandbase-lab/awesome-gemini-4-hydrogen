@@ -2,12 +2,12 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-52 Gemini 4 Hydrogen videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with Gemini 4 Hydrogen on SandBase Lab. New to prompting Gemini 4 Hydrogen? Start with the [prompt guide](prompt-guide.md).
+53 Gemini 4 Hydrogen videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with Gemini 4 Hydrogen on SandBase Lab. New to prompting Gemini 4 Hydrogen? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X, where the prompt is shared. Some creators describe the task rather than pasting the whole prompt, and some put the full text in a reply: open the post on X to read the thread. Posts keep the creator's language.
 
 - [3D scenes](#3d-scene) (12)
-- [Motion graphics](#motion-graphics) (6)
+- [Motion graphics](#motion-graphics) (7)
 - [Product UI](#ui-demo) (1)
 - [Explainers](#explainer) (1)
 - [Tests & comparisons](#comparison) (32)
@@ -305,22 +305,41 @@ Each model does one part of the pipeline.
 See the full prompt set used in the reply section below.
 ```
 
-### Little Ember Wings AI music video
+### Elysium of porcelain and gold music video
 
-[@DavidLi36143625](https://x.com/DavidLi36143625/status/2125918679196107086) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2125918679196107086/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2125918679196107086?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-hydrogen&utm_content=prompt-index)
+[@DavidLi36143625](https://x.com/DavidLi36143625/status/2127262417864605789) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2127262417864605789/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2127262417864605789?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-hydrogen&utm_content=prompt-index)
 
 ```text
 Today's Sharing
 
-Little Ember Wings
+Elysium of Porcelain and Gold
 
-New Music Video made with @Grok @Imagine
+New Instrumental Music Video made with @Grok @Imagine
 
-Story/Prompt Design: Gemini 4 Hydrogen
-Image/Video: Grok Imagine (Agent Mode)
+Scene/Prompt Design: Gemini 4 Hydrogen
+Image/Video: Grok Imagine
 Music: Suno
 
 See the full prompt set used in the reply section below.
+
+Note: This video project was inspired by the quoted post. Thanks to @RockGrokAI for sharing the prompt.
+```
+
+### Fight at the wet market realistic video
+
+[@DavidLi36143625](https://x.com/DavidLi36143625/status/2127951395286593653) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2127951395286593653/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2127951395286593653?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-hydrogen&utm_content=prompt-index)
+
+```text
+Today's Sharing
+
+Fight at the Wet Market
+
+New Realistic Fighting Video made with @Grok @Imagine
+
+Image/Video: Grok Imagine
+Scene/Prompt Design: Gemini 4 Hydrogen
+
+See the prompt set used in the reply section below.
 ```
 
 <a id="ui-demo"></a>
