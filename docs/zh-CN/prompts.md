@@ -6,11 +6,11 @@
 
 每条都按 X 上发布的原文引用作者帖子。有的作者描述的是任务而不是完整提示词，有的把全文放在回复里，请打开 X 原帖查看讨论串。帖子原文保留作者语言。
 
-- [3D 场景](#3d-scene) (12)
+- [3D 场景](#3d-scene) (11)
 - [动效](#motion-graphics) (7)
 - [产品界面](#ui-demo) (1)
 - [讲解](#explainer) (1)
-- [测试对比](#comparison) (32)
+- [测试对比](#comparison) (33)
 
 <a id="3d-scene"></a>
 
@@ -77,22 +77,6 @@ Gemini 4 Hydrogen (Xhigh)
 Prompt: A 3D animated scene of a pelican riding a bicycle.
 
 In my opinion, the Hydrogen model still needs significant improvements, especially in animation realism, movement, and overall output quality.
-```
-
-### 三维双缝干涉量子物理实验模拟
-
-[@analogalok](https://x.com/analogalok/status/2121163760081440784) · 0:30 · [观看](https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2121163760081440784/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2121163760081440784?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-hydrogen&utm_content=prompt-index)
-
-```text
-just one shotted a hyper realistic 3D double slit quantum physics lab in a single HTML file using Gemini 4 Hydrogen.
-
-real Fresnel diffraction math, single photon mode, even a motorized which way detector that collapses the interference pattern in real time.
-
-honestly makes me sick how jealous i am of kids in school right now. having this at home for $0 would’ve easily added 15-20 IQ points to my brain.
-
-we used to stare at static 2D diagrams in dusty textbooks and pretend we understood wave particle duality lol
-
-check out the prompt in the replies and build your own.
 ```
 
 ### 使用群集模式的Three.js动画测试
@@ -188,30 +172,6 @@ Prompt 放评论区了 ⬇️
 #Gemini4Hydrogen #Threejs #WebGL #VibeCoding
 ```
 
-### Three.js交互式3D直流电机
-
-[@analogalok](https://x.com/analogalok/status/2122608311912780243) · [观看](https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2122608311912780243/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2122608311912780243?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-hydrogen&utm_content=prompt-index)
-
-```text
-bro Gemini 4 Hydrogen (xHigh) is cracked
-
-63 input tokens -> 57,222 output tokens
-
-Gemini 4 Hydrogen just one shotted a full interactive 3D DC motor in Three.js and the physics are actually insane:
-
-- Curved N -> S magnetic field lines + flux pulses
-- Gold conventional current arrows (I) going the opposite way
-- Real time Lorentz force vectors (F = I·L × B)
-- Split ring commutator sparks when breaking contact
-- Live oscilloscope plotting Torque, Current & Back EMF
-
-Watch the green force arrows and blue wire rings the exact second the commutator hits the 90° gap.
-
-Prompt: create a very realistic animation of how an electric motor works showing everything clearly even the magnetic field, electrons etc. single html file. use any libs via cdn
-
-For comparison with High reasoning, checkout the quoted post.
-```
-
 ### Three.js科幻机甲组装发射动画
 
 [@alohaproxy](https://x.com/alohaproxy/status/2122609183837049037) · [观看](https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2122609183837049037/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2122609183837049037?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-hydrogen&utm_content=prompt-index)
@@ -226,6 +186,38 @@ It generated the entire thing in under 5 minutes.
 Built with @AiHubMix 
 
 Here's what it cooked, details/prompt below💀👇
+```
+
+### 从地球到自由女神像的3D缩放场景
+
+[@analogalok](https://x.com/analogalok/status/2128403657976905948) · [观看](https://www.sandbase.ai/lab/media/x/minimax-m3-1-flash/2128403657976905948/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2128403657976905948?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-hydrogen&utm_content=prompt-index)
+
+```text
+The model is MiniMax M4 (early preview: M78) and I’m 🤯
+
+Huge thanks to @MiniMax_AI for the early access!
+
+I gave MiniMax Agent ONE prompt on default reasoning: build a realistic single HTML Earth to Statue of Liberty zoom.
+
+It worked autonomously for ~2 hours and 40 minutes straight without me touching the keyboard once:
+
+- Pulled NYC Open Data + OSM footprints and packed 70,441 actual buildings across NYC and the NJ waterfront
+- Spawned a sub-agent to sculpt the statue, saw it stall, killed its own sub-agent, searched the web, found a real 1M-triangle 3D scan, baked AO, and simplified it to 299k triangles
+- Spun up headless Chromium to visually inspect its own frames, caught issues and fixed all of them.
+
+1 prompt. 295+ tool calls. 173 thinking turns. 2 context compactions.
+
+Output: one single 4.39 MB HTML file.
+
+Huge leap over MiniMax M3.1 Flash and night and day compared to M2.
+
+Honestly, the more I test frontier models on prompts like this, the more I wonder if we’re all just living inside someone’s single HTML file.
+
+putting minimax M4 head to head against the current heavy weights such as the Gemini 4 Neon, Gemini 4 Hydrogen, Step 5, DeepSeek V4.1 Flash 1017, and Qwen 4 Max with one shot html prompts.
+
+dropped the entire prompt in the replies.
+
+Which one should I run first? Should i include any more models in the arena?
 ```
 
 <a id="motion-graphics"></a>
@@ -1015,4 +1007,51 @@ gemini 4 carbon: 10m 55s ($1.41)
 gemini 4 hydrogen: 1m 59s ($0.25)
 
 carbon built a full multiball cabinet and hit a 5x combo by frame 75
+```
+
+### 可交互的3D水下小镇
+
+[@SKYEVAL_AI](https://x.com/SKYEVAL_AI/status/2128051570063417734) · [观看](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128051570063417734/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2128051570063417734?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-hydrogen&utm_content=prompt-index)
+
+```text
+SKYEAVL Showcase: 3D underwater town.
+
+We put three Gemini models in the same 3D environment to see who actually understands spatial logic.
+ 
+Gemini 4 Carbon VS Gemini 4 Neon VS Gemini 4 Hydrogen
+
+Same prompt. 3D underwater town. But who built the best interactive mechanics?
+ 
+We tested them to see if they can generate truly explorable 3D environments. Here is how they performed:
+ 
+Gemini 4 Carbon
+Supported basic keyboard movement and simple navigation.
+
+Time: 625.4s
+
+Tokens: 46922
+ 
+Gemini 4 Neon
+Strong spatial awareness. Allowed full camera rotation and supported swimming mechanics in the deep sea area.
+
+Time: 501.7s
+
+Tokens: 52060
+ 
+Gemini 4 Hydrogen
+The most immersive exploration loop. Successfully implemented E key interactions for deeper engagement.
+
+Time: 243.4s
+
+Tokens: 38137
+ 
+Rendering a 3D model is easy. Making it interactive is the real challenge.
+ 
+Look at the data. Gemini 4 Hydrogen built the most complex mechanics with the shortest time and the lowest token usage. That is a massive generation gap.
+ 
+Watch the side by side Three.js comparison below.
+ 
+Which model wins this round for you?
+ 
+#Gemini #Threejs #3D #WebDev #GameDev
 ```

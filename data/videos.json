@@ -267,7 +267,7 @@
   "durationMs": 60000,
   "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2120951069874532806/video.mp4",
   "promptShared": false,
-  "featured": null,
+  "featured": 0,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2120951069874532806/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2120951069874532806"
  },
@@ -947,25 +947,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2121163593114919253"
  },
  {
-  "id": "2121163760081440784",
-  "title": "A 3D double slit quantum physics lab",
-  "title_zh": "三维双缝干涉量子物理实验模拟",
-  "category": "3d-scene",
-  "author": {
-   "handle": "analogalok",
-   "name": "Alok"
-  },
-  "postUrl": "https://x.com/analogalok/status/2121163760081440784",
-  "createdAt": "2026-11-13T08:50:24.000Z",
-  "durationMs": 29933,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2121163760081440784/video.mp4",
-  "promptShared": true,
-  "promptText": "just one shotted a hyper realistic 3D double slit quantum physics lab in a single HTML file using Gemini 4 Hydrogen.\n\nreal Fresnel diffraction math, single photon mode, even a motorized which way detector that collapses the interference pattern in real time.\n\nhonestly makes me sick how jealous i am of kids in school right now. having this at home for $0 would’ve easily added 15-20 IQ points to my brain.\n\nwe used to stare at static 2D diagrams in dusty textbooks and pretend we understood wave particle duality lol\n\ncheck out the prompt in the replies and build your own.",
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2121163760081440784/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2121163760081440784"
- },
- {
   "id": "2121165467821936651",
   "title": "Recreating the iron throne hall in Blender",
   "title_zh": "Blender MCP 复刻铁王座大厅",
@@ -1578,7 +1559,7 @@
   "durationMs": 44535,
   "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2121465962863919238/video.mp4",
   "promptShared": false,
-  "featured": 2,
+  "featured": 3,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2121465962863919238/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2121465962863919238"
  },
@@ -1813,7 +1794,7 @@
   "durationMs": 19528,
   "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2121622062317895753/video.mp4",
   "promptShared": false,
-  "featured": 1,
+  "featured": 2,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2121622062317895753/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2121622062317895753"
  },
@@ -1941,7 +1922,7 @@
   "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2121745863827697687/video.mp4",
   "promptShared": true,
   "promptText": "Gemini 4 Hydrogen lets you pull apart the motor in your mitochondria.\nYou drive its ring: 8 protons and 3 ATP per full turn.\n\nAt thinking level \"high\", it wrote the whole app in one call from one prompt, and I made one small camera fix afterwards.\nOne prompt. 201 seconds. About 36 cents.\nThe shape comes from real cryo-EM coordinates; the motion is simplified.\n@DemisHassabis @SundarPichai",
-  "featured": 0,
+  "featured": 1,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2121745863827697687/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2121745863827697687"
  },
@@ -2014,7 +1995,7 @@
   "durationMs": 42422,
   "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2121877676042682538/video.mp4",
   "promptShared": false,
-  "featured": 4,
+  "featured": 5,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2121877676042682538/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2121877676042682538"
  },
@@ -2789,25 +2770,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2122547991894737058"
  },
  {
-  "id": "2122608311912780243",
-  "title": "Interactive 3D DC motor in Three.js",
-  "title_zh": "Three.js交互式3D直流电机",
-  "category": "3d-scene",
-  "author": {
-   "handle": "analogalok",
-   "name": "Alok"
-  },
-  "postUrl": "https://x.com/analogalok/status/2122608311912780243",
-  "createdAt": "2026-11-17T08:30:32.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2122608311912780243/video.mp4",
-  "promptShared": true,
-  "promptText": "bro Gemini 4 Hydrogen (xHigh) is cracked\n\n63 input tokens -> 57,222 output tokens\n\nGemini 4 Hydrogen just one shotted a full interactive 3D DC motor in Three.js and the physics are actually insane:\n\n- Curved N -> S magnetic field lines + flux pulses\n- Gold conventional current arrows (I) going the opposite way\n- Real time Lorentz force vectors (F = I·L × B)\n- Split ring commutator sparks when breaking contact\n- Live oscilloscope plotting Torque, Current & Back EMF\n\nWatch the green force arrows and blue wire rings the exact second the commutator hits the 90° gap.\n\nPrompt: create a very realistic animation of how an electric motor works showing everything clearly even the magnetic field, electrons etc. single html file. use any libs via cdn\n\nFor comparison with High reasoning, checkout the quoted post.",
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2122608311912780243/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2122608311912780243"
- },
- {
   "id": "2122609183837049037",
   "title": "Sci-Fi Mech Assembling and Launching in Three.js",
   "title_zh": "Three.js科幻机甲组装发射动画",
@@ -3366,7 +3328,7 @@
   "durationMs": null,
   "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2124421508563149279/video.mp4",
   "promptShared": false,
-  "featured": 5,
+  "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2124421508563149279/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2124421508563149279"
  },
@@ -3403,7 +3365,7 @@
   "durationMs": null,
   "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2124730278992367846/video.mp4",
   "promptShared": false,
-  "featured": 3,
+  "featured": 4,
   "poster": "https://www.sandbase.ai/lab/media/x/glm-5-4/2124745913457627404/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2124730278992367846"
  },
@@ -4283,6 +4245,25 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2128004458382823567"
  },
  {
+  "id": "2128051570063417734",
+  "title": "An interactive 3D underwater town",
+  "title_zh": "可交互的3D水下小镇",
+  "category": "comparison",
+  "author": {
+   "handle": "SKYEVAL_AI",
+   "name": "SKYEVAL"
+  },
+  "postUrl": "https://x.com/SKYEVAL_AI/status/2128051570063417734",
+  "createdAt": "2026-12-02T09:00:06.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128051570063417734/video.mp4",
+  "promptShared": true,
+  "promptText": "SKYEAVL Showcase: 3D underwater town.\n\nWe put three Gemini models in the same 3D environment to see who actually understands spatial logic.\n \nGemini 4 Carbon VS Gemini 4 Neon VS Gemini 4 Hydrogen\n\nSame prompt. 3D underwater town. But who built the best interactive mechanics?\n \nWe tested them to see if they can generate truly explorable 3D environments. Here is how they performed:\n \nGemini 4 Carbon\nSupported basic keyboard movement and simple navigation.\n\nTime: 625.4s\n\nTokens: 46922\n \nGemini 4 Neon\nStrong spatial awareness. Allowed full camera rotation and supported swimming mechanics in the deep sea area.\n\nTime: 501.7s\n\nTokens: 52060\n \nGemini 4 Hydrogen\nThe most immersive exploration loop. Successfully implemented E key interactions for deeper engagement.\n\nTime: 243.4s\n\nTokens: 38137\n \nRendering a 3D model is easy. Making it interactive is the real challenge.\n \nLook at the data. Gemini 4 Hydrogen built the most complex mechanics with the shortest time and the lowest token usage. That is a massive generation gap.\n \nWatch the side by side Three.js comparison below.\n \nWhich model wins this round for you?\n \n#Gemini #Threejs #3D #WebDev #GameDev",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128051570063417734/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2128051570063417734"
+ },
+ {
   "id": "2128068409006965127",
   "title": "Multi-agent autonomous development workflow with Gemini 4",
   "title_zh": "Gemini 4 多模型协同自主开发工作流",
@@ -4353,5 +4334,96 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2128155193166721325/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2128155193166721325"
+ },
+ {
+  "id": "2128336657053278578",
+  "title": "Restoring Pixel live wallpaper animations on Android",
+  "title_zh": "在安卓上恢复Pixel动态壁纸熄屏显示动画",
+  "category": "ui-demo",
+  "author": {
+   "handle": "SLKVinyl",
+   "name": "SLK15"
+  },
+  "postUrl": "https://x.com/SLKVinyl/status/2128336657053278578",
+  "createdAt": "2026-12-03T03:52:56.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2128336657053278578/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2128336657053278578/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2128336657053278578"
+ },
+ {
+  "id": "2128403657976905948",
+  "title": "3D zoom from Earth to Statue of Liberty",
+  "title_zh": "从地球到自由女神像的3D缩放场景",
+  "category": "3d-scene",
+  "author": {
+   "handle": "analogalok",
+   "name": "Alok"
+  },
+  "postUrl": "https://x.com/analogalok/status/2128403657976905948",
+  "createdAt": "2026-12-03T08:19:10.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/minimax-m3-1-flash/2128403657976905948/video.mp4",
+  "promptShared": true,
+  "promptText": "The model is MiniMax M4 (early preview: M78) and I’m 🤯\n\nHuge thanks to @MiniMax_AI for the early access!\n\nI gave MiniMax Agent ONE prompt on default reasoning: build a realistic single HTML Earth to Statue of Liberty zoom.\n\nIt worked autonomously for ~2 hours and 40 minutes straight without me touching the keyboard once:\n\n- Pulled NYC Open Data + OSM footprints and packed 70,441 actual buildings across NYC and the NJ waterfront\n- Spawned a sub-agent to sculpt the statue, saw it stall, killed its own sub-agent, searched the web, found a real 1M-triangle 3D scan, baked AO, and simplified it to 299k triangles\n- Spun up headless Chromium to visually inspect its own frames, caught issues and fixed all of them.\n\n1 prompt. 295+ tool calls. 173 thinking turns. 2 context compactions.\n\nOutput: one single 4.39 MB HTML file.\n\nHuge leap over MiniMax M3.1 Flash and night and day compared to M2.\n\nHonestly, the more I test frontier models on prompts like this, the more I wonder if we’re all just living inside someone’s single HTML file.\n\nputting minimax M4 head to head against the current heavy weights such as the Gemini 4 Neon, Gemini 4 Hydrogen, Step 5, DeepSeek V4.1 Flash 1017, and Qwen 4 Max with one shot html prompts.\n\ndropped the entire prompt in the replies.\n\nWhich one should I run first? Should i include any more models in the arena?",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/minimax-m3-1-flash/2128403657976905948/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2128403657976905948"
+ },
+ {
+  "id": "2128489246285877415",
+  "title": "Comparison of MiniMax M4 and Gemini models",
+  "title_zh": "MiniMax M4与Gemini模型的生成效果对比",
+  "category": "comparison",
+  "author": {
+   "handle": "analogalok",
+   "name": "Alok"
+  },
+  "postUrl": "https://x.com/analogalok/status/2128489246285877415",
+  "createdAt": "2026-12-03T13:59:16.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2128489246285877415/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2128489246285877415/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2128489246285877415"
+ },
+ {
+  "id": "2128489963696410977",
+  "title": "Transparent interactive animations of complex machines",
+  "title_zh": "复杂机械的透明交互动画展示",
+  "category": "3d-scene",
+  "author": {
+   "handle": "prayag_sonar",
+   "name": "prayag sonar"
+  },
+  "postUrl": "https://x.com/prayag_sonar/status/2128489963696410977",
+  "createdAt": "2026-12-03T14:02:07.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2128489963696410977/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2128489963696410977/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2128489963696410977"
+ },
+ {
+  "id": "2128580788073419051",
+  "title": "A 3D model of a ruined castle",
+  "title_zh": "一座废墟城堡的3D模型",
+  "category": "3d-scene",
+  "author": {
+   "handle": "deweytn",
+   "name": "Claudia Galeán (💫,💫)"
+  },
+  "postUrl": "https://x.com/deweytn/status/2128580788073419051",
+  "createdAt": "2026-12-03T20:03:01.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2128580788073419051/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2128580788073419051/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2128580788073419051"
  }
 ]
