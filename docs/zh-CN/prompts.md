@@ -2,12 +2,12 @@
 
 [English](../prompts.md) · 简体中文 · [← 返回合集](../../README.zh-CN.md)
 
-共 53 条 Gemini 4 Hydrogen 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 Gemini 4 Hydrogen 一键 **复刻**。第一次写 Gemini 4 Hydrogen 提示词？先看 [提示词写法](prompt-guide.md)。
+共 55 条 Gemini 4 Hydrogen 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 Gemini 4 Hydrogen 一键 **复刻**。第一次写 Gemini 4 Hydrogen 提示词？先看 [提示词写法](prompt-guide.md)。
 
 每条都按 X 上发布的原文引用作者帖子。有的作者描述的是任务而不是完整提示词，有的把全文放在回复里，请打开 X 原帖查看讨论串。帖子原文保留作者语言。
 
-- [3D 场景](#3d-scene) (11)
-- [动效](#motion-graphics) (7)
+- [3D 场景](#3d-scene) (12)
+- [动效](#motion-graphics) (8)
 - [产品界面](#ui-demo) (1)
 - [讲解](#explainer) (1)
 - [测试对比](#comparison) (33)
@@ -220,6 +220,18 @@ dropped the entire prompt in the replies.
 Which one should I run first? Should i include any more models in the arena?
 ```
 
+### 纯代码生成的实时Three.js机器人场景
+
+[@NotEnoughDash](https://x.com/NotEnoughDash/status/2129304190069412327) · [观看](https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2129304190069412327/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2129304190069412327?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-hydrogen&utm_content=prompt-index)
+
+```text
+Gemini 4 Hydrogen spent 15 minutes and 24 seconds in Google AI Studio building this real-time Three.js robot scene from a single prompt.
+
+Everything - the geometry, multi-layer rust shaders, graffiti decals, and 10-second animation loop - was generated straight in code at 60 fps with no downloaded 3D models or HDRIs.
+
+Full prompt in the first reply.
+```
+
 <a id="motion-graphics"></a>
 
 ## 动效
@@ -325,6 +337,23 @@ Note: This video project was inspired by the quoted post. Thanks to @RockGrokAI 
 Today's Sharing
 
 Fight at the Wet Market
+
+New Realistic Fighting Video made with @Grok @Imagine
+
+Image/Video: Grok Imagine
+Scene/Prompt Design: Gemini 4 Hydrogen
+
+See the prompt set used in the reply section below.
+```
+
+### 逼真刀剑格斗场景视频
+
+[@DavidLi36143625](https://x.com/DavidLi36143625/status/2129975076145803681) · [观看](https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2129975076145803681/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gemini-4-hydrogen/2129975076145803681?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-hydrogen&utm_content=prompt-index)
+
+```text
+Today's Sharing
+
+At the Mercy of Her Blade
 
 New Realistic Fighting Video made with @Grok @Imagine
 
